@@ -8,7 +8,7 @@ This is the code for the Big Data course 2026 exam. It includes the main Python 
 ## How to run the code
 The code can be run localy or using Docker. To run locally, you will need to run the code through the command line to specify the folder where the data is located through the --input variable. You can also define the --output variable (default: ./collision_output). This folder will contain the CSV of all collisions as well as their plots. And you can also change the --top-n variable (default: 100), which defines how many collisions to output.
 
-To run using Docker, download all the files from this repository, extract them to a folder, put the CSV files into the data folder, navigate to the main folder using the command line and run <i>docker-compose up --build<i>.
+To run using Docker, download all the files from this repository, extract them to a folder, put the CSV files into the data folder, navigate to the main folder using the command line and run <i>docker-compose up --build</i>.
 
 ## 1. Problem Definition
 

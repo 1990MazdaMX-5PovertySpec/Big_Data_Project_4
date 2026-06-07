@@ -1,0 +1,29 @@
+services:
+  ais-collision:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ais-collision-detection:latest
+    container_name: ais_collision
+
+    volumes:
+      - "${DATA_DIR:-./data}:/data:ro"
+      - "${OUTPUT_DIR:-./output}:/output"
+
+    command:
+      - "--input"
+      - "/data/*.csv"
+      - "--top-n"
+      - "3"
+
+    deploy:
+      resources:
+        limits:
+          memory: 8g
+        reservations:
+          memory: 4g
+
+    environment:
+      - PYTHONUNBUFFERED=1
+      - SPARK_DRIVER_MEMORY=4g
+      - SPARK_EXECUTOR_MEMORY=2g

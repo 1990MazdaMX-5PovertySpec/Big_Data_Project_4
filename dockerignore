@@ -1,0 +1,13 @@
+data/
+output/
+*.csv
+
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+.DS_Store
+.idea/
+.vscode/
+*.swp
